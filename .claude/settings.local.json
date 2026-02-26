@@ -6,7 +6,8 @@
       "Bash(git add accessibility-questionnaire.html styles.css script.js)",
       "Bash(git commit:*)",
       "Bash(gh auth status)",
-      "Bash(git add -A)"
+      "Bash(git add -A)",
+      "Bash(git push origin main)"
     ]
   }
 }
