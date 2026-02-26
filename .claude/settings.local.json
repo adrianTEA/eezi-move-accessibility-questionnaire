@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git config user.name \"Adrian\")",
+      "Bash(git config user.email \"adrian@theethicalagency.co.za\")",
+      "Bash(git add accessibility-questionnaire.html styles.css script.js)",
+      "Bash(git commit:*)",
+      "Bash(gh auth status)",
+      "Bash(git add -A)"
+    ]
+  }
+}
